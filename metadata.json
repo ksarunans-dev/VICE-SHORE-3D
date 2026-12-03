@@ -1,0 +1,6 @@
+{
+  "name": "Vice Shore Walk",
+  "description": "Sunlit 3D coastal beach walk and fetch simulation with your companion dog along Vice Beach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
